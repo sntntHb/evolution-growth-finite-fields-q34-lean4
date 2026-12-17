@@ -1,0 +1,23 @@
+{
+  "title": "Growth Function of Evolution Algebras over Finite Fields (Question 34)",
+  "description": "Standalone Lean 4 (v4.36.0, Init-only, zero external imports) resolution of Question 34 (q:growth) from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
